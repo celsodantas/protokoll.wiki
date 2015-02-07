@@ -7,7 +7,7 @@ here is a migration example:
 ```ruby
 class RenameCustomAutoIncrementsModelName < ActiveRecord::Migration
   def self.change
-    rename_column : custom_auto_increments, :model_name, :counter_model_name
+    rename_column :custom_auto_increments, :model_name, :counter_model_name
   end
 end
 ```
